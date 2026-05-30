@@ -3,8 +3,7 @@
 En [Groovy](http://groovy-lang.org/) klasse til indlæsning af data fra sygesikringskort som de læses med magnetkortlæser.
 
 ## Kortlæser
-Bemærk at ikke alle kortlæsere læser sygesikringskort korrekt.
-Der kræves en 2-spor læser som f.eks. denne fra [DanBit](http://www.danbit.dk/da/stregkode-magnetkort-rfid-pos-og-printer/11131-3-spors-magnetkortlaeser-med-usb-interface--til-sundhedskort--medlemskort-mm--med---oe-aa--sort.html)
+Bemærk at ikke alle kortlæsere læser sygesikringskort korrekt, der kræves en der kan læse 2-spor.
 
 # Data format
 
