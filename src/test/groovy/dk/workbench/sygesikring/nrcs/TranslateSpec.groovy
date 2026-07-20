@@ -15,7 +15,7 @@ class TranslateSpec  extends Specification {
     /**
      * Dummmy class der implementere Translate trait'en
      */
-    @SuppressWarnings(['EmptyClass'])
+    @SuppressWarnings(['EmptyClass', 'ClassEndsWithBlankLine'])
     class Dummy implements Translate { }
 
     void "Test dansk NRCS tabel"() {
