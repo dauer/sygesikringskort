@@ -13,7 +13,7 @@ import spock.lang.Specification
 class TranslateSpec  extends Specification {
 
     /**
-     * Dummmy class der implementere Translate trait'en
+     * Dummy class der implementere Translate trait
      */
     @SuppressWarnings(['EmptyClass', 'ClassEndsWithBlankLine'])
     class Dummy implements Translate { }
